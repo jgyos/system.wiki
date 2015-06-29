@@ -8,8 +8,8 @@ This project is in planning stat.
 
 ## Use scenarios
 * embedded single purpose device (janOS)
-* kiosk
-* webcam (foxcam)
+* kiosk (information desk)
+* webcam (foxeye)
 * smart simple phone (red circle)
 * smart phone (gaia)
 
