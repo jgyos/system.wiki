@@ -11,6 +11,7 @@ This project is in planning stat.
 * kiosk (information desk)
 * webcam (foxeye)
 * smart simple phone (red circle)
+* smart TV
 * smart phone (gaia)
 
 ## Minimum viable Features:
@@ -23,10 +24,13 @@ Feature candidates
 * wrap UI with web component
 
 ### Future
+* expand usage from kiosk, webcam, smart simple phone, smart tv, to smart phone.
+
+### Tasks
+* Minumum system
 * gulp plugin to inject content to html/js file, might be write with espree or [esprima](http://esprima.org/doc/index.html)
 * Build script to replace EntryPoint (lazyload list) based on json manifest
 * Module manager to manage plug-able modules
-
 
 ## `Imaginary` usage
 1. define your devices critical launch path
