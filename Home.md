@@ -19,6 +19,7 @@ x embedded single purpose device (refer to [janOS](https://github.com/jan-os/jan
 ## Minimum viable Features:
 * boot to launch a landing web page (the homescreen)
 * provide gecko proxy: wrap the emit/receive gecko content events
+* able to launch webapps
 
 Feature candidates
 * Provide First time usage hook for device setup
