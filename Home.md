@@ -7,7 +7,7 @@ The goal is to come out a compact Firefox OS system core that variety of project
 This project is in planning stat.
 
 ## Use scenarios
-* embedded single purpose device (janOS)
+* embedded single purpose device (janOS) <- first mile
 * kiosk (information desk)
 * webcam (foxeye)
 * smart simple phone (red circle)
@@ -22,6 +22,7 @@ Feature candidates
 * Provide First time usage hook for device setup
 * provide app relay: In-app-communication (IAC) between apps
 * wrap UI with web component
+* hosted system by service worker
 
 ### Future
 * expand usage from kiosk, webcam, smart simple phone, smart tv, to smart phone.
