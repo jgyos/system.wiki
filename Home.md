@@ -20,6 +20,7 @@ This project is in planning stat.
 Feature candidates
 * Provide First time usage hook for device setup
 * provide app relay: In-app-communication (IAC) between apps
+* wrap UI with web component
 
 ### Future
 * gulp plugin to inject content to html/js file, might be write with espree or [esprima](http://esprima.org/doc/index.html)
