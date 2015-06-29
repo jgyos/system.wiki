@@ -7,12 +7,14 @@ The goal is to come out a compact Firefox OS system core that variety of project
 This project is in planning stat.
 
 ## Use scenarios
-* embedded single purpose device (janOS) <- first mile
 * kiosk (information desk)
 * webcam (foxeye)
 * smart simple phone (red circle)
 * smart TV
 * smart phone (gaia)
+
+## None target
+x embedded single purpose device (refer to [janOS](https://github.com/jan-os/janos))
 
 ## Minimum viable Features:
 * boot to launch a landing web page (the homescreen)
