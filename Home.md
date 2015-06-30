@@ -26,6 +26,7 @@ This project is in planning stat.
   * provide gecko proxy: wrap the emit/receive gecko content events
 
 * 2nd phase: hardware feature support
+  * hardware module support
   * gulp plugin to inject content to html/js file, might be write with espree or [esprima](http://esprima.org/doc/index.html)
   * Build script to replace EntryPoint (lazyload list) based on json manifest
 
@@ -33,6 +34,10 @@ This project is in planning stat.
   * able to launch webapps
   * window management
   * app window wrap in web component
+
+* 4rd phase: input-able kiosk
+  * alert/confirm/input dialogs
+  * keyboard
 
 Feature candidates
 * Provide First time usage hook for device setup
