@@ -1,4 +1,4 @@
-# Xirang
+# JGYOS
 
 The goal is to come out a compact Firefox OS system core that variety of projects could build upon it.
 
@@ -7,34 +7,39 @@ The goal is to come out a compact Firefox OS system core that variety of project
 This project is in planning stat.
 
 ## Use scenarios
+* embedded single purpose device (refer to [janOS](https://github.com/jan-os/janos))
 * kiosk (information desk)
 * webcam (foxeye)
 * smart simple phone (red circle)
 * smart TV
 * smart phone (gaia)
 
-## None target
-x embedded single purpose device (refer to [janOS](https://github.com/jan-os/janos))
+
+## Vision
+* expand usage from kiosk, webcam, smart simple phone, smart tv, to smart phone and more.
+
 
 ## Minimum viable Features:
-* boot to launch a landing web page (the homescreen)
-* provide gecko proxy: wrap the emit/receive gecko content events
-* able to launch webapps
+
+* 1st phase: embedded single purpose device
+** Minimum system: boot to launch a landing web page (the homescreen)
+** provide gecko proxy: wrap the emit/receive gecko content events
+
+* 2nd phase: hardware feature support
+** gulp plugin to inject content to html/js file, might be write with espree or [esprima](http://esprima.org/doc/index.html)
+* Build script to replace EntryPoint (lazyload list) based on json manifest
+
+* 3rd phase: kiosk (information desk)
+** able to launch webapps
 
 Feature candidates
 * Provide First time usage hook for device setup
+* bower install modules
 * provide app relay: In-app-communication (IAC) between apps
 * wrap UI with web component
 * hosted system by service worker
-
-### Future
-* expand usage from kiosk, webcam, smart simple phone, smart tv, to smart phone.
-
-### Tasks
-* Minumum system
-* gulp plugin to inject content to html/js file, might be write with espree or [esprima](http://esprima.org/doc/index.html)
-* Build script to replace EntryPoint (lazyload list) based on json manifest
 * Module manager to manage plug-able modules
+
 
 ## `Imaginary` usage
 1. define your devices critical launch path
