@@ -22,15 +22,17 @@ This project is in planning stat.
 ## Minimum viable Features:
 
 * 1st phase: embedded single purpose device
-** Minimum system: boot to launch a landing web page (the homescreen)
-** provide gecko proxy: wrap the emit/receive gecko content events
+  * Minimum system: boot to launch a landing web page (the homescreen)
+  * provide gecko proxy: wrap the emit/receive gecko content events
 
 * 2nd phase: hardware feature support
-** gulp plugin to inject content to html/js file, might be write with espree or [esprima](http://esprima.org/doc/index.html)
-* Build script to replace EntryPoint (lazyload list) based on json manifest
+  * gulp plugin to inject content to html/js file, might be write with espree or [esprima](http://esprima.org/doc/index.html)
+  * Build script to replace EntryPoint (lazyload list) based on json manifest
 
 * 3rd phase: kiosk (information desk)
-** able to launch webapps
+  * able to launch webapps
+  * window management
+  * app window wrap in web component
 
 Feature candidates
 * Provide First time usage hook for device setup
