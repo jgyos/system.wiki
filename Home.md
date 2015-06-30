@@ -2,15 +2,19 @@
 
 The goal is to come out a compact Firefox OS system core that variety of projects could build upon it.
 
+## Design philosophy
+
+Front-end Developer friendly, `use best-of-breed web technologies` such as gulp and bower to build code and manage packages. Wrap hardware support into `plug-able modules` and turn UI module as `web component`, so developer could reuse them to `build your own device`.
+
 ## Stat
 
 This project is in planning stat.
 
 ## Use scenarios
 * embedded single purpose device (refer to [janOS](https://github.com/jan-os/janos))
+* ipcam (foxeye)
 * kiosk (information desk)
-* webcam (foxeye)
-* smart simple phone (red circle)
+* smart simple phone (red square)
 * smart TV
 * smart phone (gaia)
 
