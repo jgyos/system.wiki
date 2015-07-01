@@ -4,7 +4,7 @@ The goal is to come out a compact Firefox OS system core that variety of project
 
 ## Design philosophy
 
-Front-end Developer friendly, `use best-of-breed web technologies` such as gulp and bower to build code and manage packages. Wrap hardware support into `plug-able modules` and turn UI module as `web component`, so developer could reuse them to `build your own device`.
+Front-end Developer friendly, `use best-of-breed web technologies` such as gulp and es6 module to build code and manage modules. Wrap hardware support into `plug-able modules` and turn UI module as `web component`, so developer could reuse them to `build your own device`.
 
 ## Stat
 
