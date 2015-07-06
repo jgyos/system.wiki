@@ -13,3 +13,9 @@ The communication between services is handled by system app, like a message hub.
 The sequence in service list is the sequence they are loaded. In linux's rc.d, it executes the executable one by one in sequence. Like rc.d, system app loads a service and wait for the first ping back from service. Once a service pinged back, system app loads next service.
 
 In this kind of design, a service should ping back ASAP if it wants to let other services run in parallel.
+
+## Messaging
+
+System app uses postMessage to all services. A service can use window.onmessage to receive the data. A service may use '''app://system.gaiamobile.org''' or '''*''' at origin field.
+
+The first message is a string whose value is '''ping'''. A service should send '''pong''' once it feels everything is cool.
