@@ -7,9 +7,9 @@ Because of shortage of Web API, we only have system app who can communicate with
 We view apps as service daemon in this system app. All apps are registered as a list of service, like `rc.d`.
 
 There are 3 types of services provided by system: daemon, module, app
-* daemon: module runs without visual presentation
-* module: embedded iframe, can communicate with system with postMessage
-* app: module runs in different process
+* daemon: sysapp runs without visual presentation
+* sysapp: embedded iframe, can communicate with system with postMessage
+* app: sysapp runs in different process
 
 The communication between services is handled by system app, like a message hub. All services have a dedicated connection with system app. Messages from services or gecko are viewed the same and pumping through all services. To prevent message overflowing, services may have a filter to receive specific kinds of messages.
 
