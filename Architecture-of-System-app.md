@@ -6,7 +6,7 @@ Because of shortage of Web API, we only have system app who can communicate with
 
 We view apps as service daemon in this system app. All apps are registered as a list of service, like `rc.d`.
 
-There are 3 types of services provided by system: daemon, module, app
+There are 3 types of services provided by system: daemon, sysapp, app
 * daemon: sysapp runs without visual presentation
 * sysapp: embedded iframe, can communicate with system with postMessage
 * app: sysapp runs in different process
